@@ -1,0 +1,386 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SazmanYar.Api</name>
+    </assembly>
+    <members>
+        <member name="M:SazmanYar.Api.Controllers.AccessGroupController.Create(SazmanYar.Application.Dto.AccessGroup.CreateGroup.AddGroupAccessDto)">
+            <summary>
+            ایجاد  گروه دسترسی  جدید
+            </summary>
+            <param name="dto">اطلاعات گروه دسترسی</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.AccessGroupController.Update(SazmanYar.Application.Dto.AccessGroup.CreateGroup.UpdateAccessGroupDto,System.Int64)">
+            <summary>
+            ویرایش  گروه دسترسی 
+            </summary>
+            <param name="dto">اطلاعات گروه دسترسی</param>
+            <param name="id">ردیف گروه دسترسی</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.AccessGroupController.Delete(System.Int64)">
+            <summary>
+            حذف گروه دسترسی
+            </summary>
+            <param name="id"> ردیف گروه دسترسی</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.AccessGroupController.GetAssignmentById(System.Int64)">
+            <summary>
+            دریافت یک   گروه دسترسی 
+            </summary>
+            <param name="id">  ردیف   گروه دسترسی</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.AccessGroupController.GetAll">
+            <summary>
+            دریافت    همه  گروه دسترسی  ها 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Assignment.AssignmentController.Create(SazmanYar.Application.Dto.Assignment.BudgetAssignment.CreateBudgetAssignmentDto,System.Threading.CancellationToken)">
+            <summary>
+            ایجاد  تخصیص جدید
+            </summary>
+            <param name="dto">اطلاعات تخصیص</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Assignment.AssignmentController.Update(SazmanYar.Application.Dto.Assignment.BudgetAssignment.CreateBudgetAssignmentDto,System.Int64)">
+            <summary>
+            ویرایش  تخصیص جدید
+            </summary>
+            <param name="dto">اطلاعات تخصیص</param>
+            <param name="id">ردیف تخصیص</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Assignment.AssignmentController.Delete(System.Int64)">
+            <summary>
+            حذف تخصیص
+            </summary>
+            <param name="id"> ردیف تخصیص</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Assignment.AssignmentController.GetAssignmentById(System.Int64)">
+            <summary>
+            دریافت یک   تخصیص 
+            </summary>
+            <param name="id">  ردیف   تخصیص</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Assignment.AssignmentController.GetAll">
+            <summary>
+            دریافت    همه تخصیص  ها 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Assignment.AssignmentController.GetAllByUserId(System.Guid)">
+            <summary>
+             دریافت  همه تخصیص  ها  بر اساس کاربر ثبت کننده
+            </summary>
+            <param name="userId">  ردیف کاربر</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Payment.PaymentController.Update(SazmanYar.Application.Dto.Payment.AddPaymentDto,System.Int64)">
+            <summary>
+            ویرایش  پرداخت 
+            </summary>
+            <param name="dto">اطلاعات پرداخت</param>
+            <param name="id">ردیف پرداخت</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Payment.PaymentController.Delete(System.Int64)">
+            <summary>
+            حذف پرداخت
+            </summary>
+            <param name="id"> ردیف پرداخت</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Payment.PaymentController.GetById(System.Int64)">
+            <summary>
+            دریافت یک   پرداخت 
+            </summary>
+            <param name="id">  ردیف   پرداخت</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Payment.PaymentController.GetAll">
+            <summary>
+            دریافت    همه پرداخت ها 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Payment.PaymentController.GetAllByUser(System.Guid)">
+            <summary>
+             دریافت همه پرداخت ها یر اساس کاربر ثبت کننده
+            </summary>
+            <param name="userId"> ردیف کاربر  </param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.Create(SazmanYar.Application.Dto.Request.BudgetReuest.CreateBudgetRequestDto)">
+            <summary>
+            ایجاد  درخواست جدید
+            </summary>
+            <param name="dto">اطلاعات درخواست</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.CreateByUserAccess(SazmanYar.Application.Dto.Request.BudgetReuest.CreateBudgetRequestDto,System.Guid)">
+            <summary>
+             ایجاد  درخواست جدید بر اساس دسترسی کاربر
+            </summary>
+            <param name="dto">اطلاعات درخواست</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.Update(SazmanYar.Application.Dto.Request.BudgetReuest.UpdateBudgetRequestDto,System.Int64)">
+            <summary>
+            ویرایش  درخواست جدید
+            </summary>
+            <param name="dto">اطلاعات درخواست</param>
+            <param name="id">ردیف درخواست</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.UpdateByUserAccess(SazmanYar.Application.Dto.Request.BudgetReuest.UpdateBudgetRequestDto,System.Int64,System.Guid)">
+            <summary>
+            ویرایش  درخواست براساس دسترسی کاربر 
+            </summary>
+            <param name="dto">اطلاعات درخواست</param>
+            <param name="id">ردیف درخواست</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.Delete(System.Int64)">
+            <summary>
+            حذف درخواست
+            </summary>
+            <param name="id"> ردیف درخواست</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.DeleteByUserAccess(System.Int64,System.Guid)">
+            <summary>
+             حذف درخواست بر اساس دسترسی کاربر
+            </summary>
+            <param name="id"> ردیف درخواست</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.GetById(System.Int64)">
+            <summary>
+            دریافت یک   درخواست 
+            </summary>
+            <param name="id">  ردیف   درخواست</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.GetAll">
+            <summary>
+            دریافت    همه درخواست ها 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.GetTotalCosts">
+            <summary>
+            دریافت  هزینه کل هر درخواست  
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.GetAllByUser(System.Guid)">
+            <summary>
+            دریافت همه درخواست ها یر اساس کاربر ثبت کننده
+            </summary>
+            <param name="userId"> ردیف کاربر  </param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.GetAllByUserAcssess(System.Guid)">
+            <summary>
+            دریافت همه درخواست ها یر اساس دسترسی کاربر  
+            </summary>
+            <param name="userId"> ردیف کاربر  </param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.GetAllRequestType(System.Guid)">
+            <summary>
+            دریافت همه نوع درخواست ها یر اساس کاربر دسترسی 
+            </summary>
+            <param name="userId"> ردیف کاربر  </param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Request.BudgetRequest.BudgetRequestsController.GetAllCreditPlaces(System.Guid)">
+            <summary>
+            دریافت همه  محل تامین اعتبار ها یر اساس کاربر دسترسی 
+            </summary>
+            <param name="userId"> ردیف کاربر  </param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.CreditPlaceController.GetById(System.Int64)">
+            <summary>
+            دریافت یک محل تامین اعتبار 
+            </summary>
+            <param name="id">  ردیف محل تامین اعتبار</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.CreditPlaceController.GetAll">
+            <summary>
+            دریافت همه محل های تامین اعتبار 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.CreditPlaceController.Create(SazmanYar.Application.Dto.Setting.Credit.CreateCreditPlaceDto)">
+            <summary>
+            ایجاد محل تامین اعتبار جدید
+            </summary>
+            <param name="dto">اطلاعات محل تامین اعتبار</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.CreditPlaceController.Update(System.Int64,SazmanYar.Application.Dto.Setting.Credit.UpdateCreditPlaceDto)">
+            <summary>
+            ویرایش محل تامین اعتبار 
+            </summary>
+            <param name="dto">اطلاعات محل تامین اعتبار</param>
+            <param name="id"> ردیف</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.CreditPlaceController.Delete(System.Int64)">
+            <summary>
+            حذف محل تامین اعتبار 
+            </summary>
+            <param name="id"> ردیف</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Department.DepartmentController.GetById(System.Int64)">
+            <summary>
+            دریافت یک   سازمان 
+            </summary>
+            <param name="id">  ردیف   سازمان</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Department.DepartmentController.GetAll">
+            <summary>
+            دریافت همه  سازمان ها  
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Department.DepartmentController.Create(SazmanYar.Application.Dto.Setting.Department.CreateDepartmentDto)">
+            <summary>
+            ایجاد  سازمان جدید
+            </summary>
+            <param name="dto">اطلاعات سازمان</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Department.DepartmentController.Update(System.Int64,SazmanYar.Application.Dto.Setting.Department.UpdateDepartmentDto)">
+            <summary>
+            ویرایش سازمان 
+            </summary>
+            <param name="dto">اطلاعات سازمان</param>
+            <param name="id"> ردیف</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Department.DepartmentController.Delete(System.Int64)">
+            <summary>
+            حذف سازمان 
+            </summary>
+            <param name="id"> ردیف</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Payment.PaymentMethodController.GetById(System.Int64)">
+            <summary>
+            دریافت نوع پرداخت 
+            </summary>
+            <param name="id">  ردیف   نوع پرداخت</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Payment.PaymentMethodController.GetAll">
+            <summary>
+            دریافت همه پرداخت  ها  
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Payment.PaymentMethodController.Create(SazmanYar.Application.Dto.Setting.Payment.CretaePaymentMethodDto)">
+            <summary>
+            ایجاد نوع پرداخت  جدید
+            </summary>
+            <param name="dto">اطلاعات پرداخت</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Payment.PaymentMethodController.Update(System.Int64,SazmanYar.Application.Dto.Setting.Payment.UpdatePaymentMethodDto)">
+            <summary>
+            ویرایش نوع پرداخت 
+            </summary>
+            <param name="dto">اطلاعات پرداخت</param>
+            <param name="id"> ردیف</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Payment.PaymentMethodController.Delete(System.Int64)">
+            <summary>
+            حذف پرداخت 
+            </summary>
+            <param name="id"> ردیف</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Request.RequestController.GetById(System.Int64)">
+            <summary>
+            دریافت  درخواست 
+            </summary>
+            <param name="id">  ردیف   درخواست</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Request.RequestController.GetAll">
+            <summary>
+            دریافت همه درخواست ها  
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Request.RequestController.Create(SazmanYar.Application.Dto.Setting.Request.CreateRequestTypeDto)">
+            <summary>
+            ایجاد درخواست  جدید
+            </summary>
+            <param name="dto">اطلاعات پرداخت</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Request.RequestController.Update(System.Int64,SazmanYar.Application.Dto.Setting.Request.UpdateRequestTypeDto)">
+            <summary>
+            ویرایش درخواست 
+            </summary>
+            <param name="dto">اطلاعات درخواست</param>
+            <param name="id"> ردیف</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.Setting.Request.RequestController.Delete(System.Int64)">
+            <summary>
+            حذف درخوات 
+            </summary>
+            <param name="id"> ردیف</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.User.UserController.Create(SazmanYar.Application.Dto.User.AddUserDto)">
+            <summary>
+            ایجاد  کاربر   جدید
+            </summary>
+            <param name="dto">اطلاعات  کاربر</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.User.UserController.Update(SazmanYar.Application.Dto.User.AddUserDto,System.Guid)">
+            <summary>
+            ویرایش  کاربر
+            </summary>
+            <param name="dto">اطلاعات کاربر</param>
+            <param name="id">ردیف کاربر</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.User.UserController.Delete(System.Int64)">
+            <summary>
+            حذف کاربر
+            </summary>
+            <param name="id"> ردیف کاربر</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.User.UserController.GetById(System.Guid)">
+            <summary>
+            دریافت یک   کاربر 
+            </summary>
+            <param name="id">  ردیف   کاربر</param>
+            <returns></returns>
+        </member>
+        <member name="M:SazmanYar.Api.Controllers.User.UserController.GetAll">
+            <summary>
+            دریافت    همه  کاربر  ها 
+            </summary>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,17 @@
+D:\lib\SazmanYar\SazmanYar.Infrastructure\bin\Debug\net8.0\SazmanYar.Infrastructure.deps.json
+D:\lib\SazmanYar\SazmanYar.Infrastructure\bin\Debug\net8.0\SazmanYar.Infrastructure.runtimeconfig.json
+D:\lib\SazmanYar\SazmanYar.Infrastructure\bin\Debug\net8.0\SazmanYar.Infrastructure.dll
+D:\lib\SazmanYar\SazmanYar.Infrastructure\bin\Debug\net8.0\SazmanYar.Infrastructure.pdb
+D:\lib\SazmanYar\SazmanYar.Infrastructure\bin\Debug\net8.0\SazmanYar.Domain.dll
+D:\lib\SazmanYar\SazmanYar.Infrastructure\bin\Debug\net8.0\SazmanYar.Domain.pdb
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYar.Infrastructure.csproj.AssemblyReference.cache
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYar.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYar.Infrastructure.AssemblyInfoInputs.cache
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYar.Infrastructure.AssemblyInfo.cs
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYar.Infrastructure.csproj.CoreCompileInputs.cache
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYa.E945926E.Up2Date
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYar.Infrastructure.dll
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\refint\SazmanYar.Infrastructure.dll
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYar.Infrastructure.pdb
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\SazmanYar.Infrastructure.genruntimeconfig.cache
+D:\lib\SazmanYar\SazmanYar.Infrastructure\obj\Debug\net8.0\ref\SazmanYar.Infrastructure.dll

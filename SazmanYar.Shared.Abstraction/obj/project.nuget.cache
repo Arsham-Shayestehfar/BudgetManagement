@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "vM+j7JawzX0=",
+  "success": true,
+  "projectFilePath": "D:\\lib\\SazmanYar\\SazmanYar.Shared.Abstraction\\SazmanYar.Shared.Abstraction.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ACER\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.17\\microsoft.windowsdesktop.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\ACER\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.17\\microsoft.netcore.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\ACER\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.17\\microsoft.aspnetcore.app.ref.8.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}

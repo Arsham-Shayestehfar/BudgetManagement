@@ -1,0 +1,11 @@
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\bin\Debug\net8.0\SazmanYar.Shared.Abstraction.deps.json
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\bin\Debug\net8.0\SazmanYar.Shared.Abstraction.dll
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\bin\Debug\net8.0\SazmanYar.Shared.Abstraction.pdb
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\obj\Debug\net8.0\SazmanYar.Shared.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\obj\Debug\net8.0\SazmanYar.Shared.Abstraction.AssemblyInfoInputs.cache
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\obj\Debug\net8.0\SazmanYar.Shared.Abstraction.AssemblyInfo.cs
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\obj\Debug\net8.0\SazmanYar.Shared.Abstraction.csproj.CoreCompileInputs.cache
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\obj\Debug\net8.0\SazmanYar.Shared.Abstraction.dll
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\obj\Debug\net8.0\refint\SazmanYar.Shared.Abstraction.dll
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\obj\Debug\net8.0\SazmanYar.Shared.Abstraction.pdb
+D:\lib\SazmanYar\SazmanYar.Shared.Abstraction\obj\Debug\net8.0\ref\SazmanYar.Shared.Abstraction.dll

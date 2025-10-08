@@ -1,0 +1,2040 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "SazmanYar.Api",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/AccessGroup": {
+      "post": {
+        "tags": [
+          "AccessGroup"
+        ],
+        "summary": "ایجاد  گروه دسترسی  جدید",
+        "requestBody": {
+          "description": "اطلاعات گروه دسترسی",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddGroupAccessDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddGroupAccessDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddGroupAccessDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "AccessGroup"
+        ],
+        "summary": "حذف گروه دسترسی",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "description": "ردیف گروه دسترسی",
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "AccessGroup"
+        ],
+        "summary": "دریافت    همه  گروه دسترسی  ها",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/AccessGroup/{id}": {
+      "put": {
+        "tags": [
+          "AccessGroup"
+        ],
+        "summary": "ویرایش  گروه دسترسی",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف گروه دسترسی",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات گروه دسترسی",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAccessGroupDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAccessGroupDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAccessGroupDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "AccessGroup"
+        ],
+        "summary": "دریافت یک   گروه دسترسی",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف   گروه دسترسی",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Assignment": {
+      "post": {
+        "tags": [
+          "Assignment"
+        ],
+        "summary": "ایجاد  تخصیص جدید",
+        "requestBody": {
+          "description": "اطلاعات تخصیص",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetAssignmentDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetAssignmentDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetAssignmentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BudgetAssignmentView"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BudgetAssignmentView"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BudgetAssignmentView"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Assignment"
+        ],
+        "summary": "حذف تخصیص",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "description": "ردیف تخصیص",
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Assignment"
+        ],
+        "summary": "دریافت    همه تخصیص  ها",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Assignment/{id}": {
+      "put": {
+        "tags": [
+          "Assignment"
+        ],
+        "summary": "ویرایش  تخصیص جدید",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف تخصیص",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات تخصیص",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetAssignmentDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetAssignmentDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetAssignmentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Assignment"
+        ],
+        "summary": "دریافت یک   تخصیص",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف   تخصیص",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Assignment/{requestId}": {
+      "get": {
+        "tags": [
+          "Assignment"
+        ],
+        "parameters": [
+          {
+            "name": "requestId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Assignment/{userId}": {
+      "get": {
+        "tags": [
+          "Assignment"
+        ],
+        "summary": "دریافت  همه تخصیص  ها  بر اساس کاربر ثبت کننده",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "description": "ردیف کاربر",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests": {
+      "post": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "ایجاد  درخواست جدید",
+        "requestBody": {
+          "description": "اطلاعات درخواست",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "دریافت    همه درخواست ها",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/CreateByUserAccess": {
+      "post": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "ایجاد  درخواست جدید بر اساس دسترسی کاربر",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات درخواست",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBudgetRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/{id}": {
+      "put": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "ویرایش  درخواست جدید",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف درخواست",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات درخواست",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBudgetRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBudgetRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBudgetRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "حذف درخواست",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف درخواست",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "دریافت یک   درخواست",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف   درخواست",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/UpdatebyUserAccess{id}": {
+      "put": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "ویرایش  درخواست براساس دسترسی کاربر",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف درخواست",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات درخواست",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBudgetRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBudgetRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBudgetRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/DeleteByAccess/{id}": {
+      "delete": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "حذف درخواست بر اساس دسترسی کاربر",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف درخواست",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/TotalCosts": {
+      "get": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "دریافت  هزینه کل هر درخواست",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/{userId}": {
+      "get": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "دریافت همه درخواست ها یر اساس کاربر ثبت کننده",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "description": "ردیف کاربر",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/GetAllByUserAccess{userId}": {
+      "get": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "دریافت همه درخواست ها یر اساس دسترسی کاربر",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "description": "ردیف کاربر",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/GetRequestType/{userId}": {
+      "get": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "دریافت همه نوع درخواست ها یر اساس کاربر دسترسی",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "description": "ردیف کاربر",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/GetCreditPlaces/{userId}": {
+      "get": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "summary": "دریافت همه  محل تامین اعتبار ها یر اساس کاربر دسترسی",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "description": "ردیف کاربر",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/BudgetRequests/IsDeletable": {
+      "get": {
+        "tags": [
+          "BudgetRequests"
+        ],
+        "parameters": [
+          {
+            "name": "requestId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "boolean"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/CreditPlace/{id}": {
+      "get": {
+        "tags": [
+          "CreditPlace"
+        ],
+        "summary": "دریافت یک محل تامین اعتبار",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف محل تامین اعتبار",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "CreditPlace"
+        ],
+        "summary": "ویرایش محل تامین اعتبار",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات محل تامین اعتبار",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateCreditPlaceDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateCreditPlaceDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateCreditPlaceDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "CreditPlace"
+        ],
+        "summary": "حذف محل تامین اعتبار",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CreditPlace": {
+      "get": {
+        "tags": [
+          "CreditPlace"
+        ],
+        "summary": "دریافت همه محل های تامین اعتبار",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "CreditPlace"
+        ],
+        "summary": "ایجاد محل تامین اعتبار جدید",
+        "requestBody": {
+          "description": "اطلاعات محل تامین اعتبار",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateCreditPlaceDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateCreditPlaceDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateCreditPlaceDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Department/{id}": {
+      "get": {
+        "tags": [
+          "Department"
+        ],
+        "summary": "دریافت یک   سازمان",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف   سازمان",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Department"
+        ],
+        "summary": "ویرایش سازمان",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات سازمان",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateDepartmentDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateDepartmentDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateDepartmentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Department"
+        ],
+        "summary": "حذف سازمان",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Department": {
+      "get": {
+        "tags": [
+          "Department"
+        ],
+        "summary": "دریافت همه  سازمان ها",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Department"
+        ],
+        "summary": "ایجاد  سازمان جدید",
+        "requestBody": {
+          "description": "اطلاعات سازمان",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateDepartmentDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateDepartmentDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateDepartmentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Payment": {
+      "post": {
+        "tags": [
+          "Payment"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddPaymentDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddPaymentDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddPaymentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Payment"
+        ],
+        "summary": "دریافت    همه پرداخت ها",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Payment/{id}": {
+      "put": {
+        "tags": [
+          "Payment"
+        ],
+        "summary": "ویرایش  پرداخت",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف پرداخت",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات پرداخت",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddPaymentDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddPaymentDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddPaymentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Payment"
+        ],
+        "summary": "حذف پرداخت",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف پرداخت",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Payment"
+        ],
+        "summary": "دریافت یک   پرداخت",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف   پرداخت",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Payment/{userId}": {
+      "get": {
+        "tags": [
+          "Payment"
+        ],
+        "summary": "دریافت همه پرداخت ها یر اساس کاربر ثبت کننده",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "description": "ردیف کاربر",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/PaymentMethod/{id}": {
+      "get": {
+        "tags": [
+          "PaymentMethod"
+        ],
+        "summary": "دریافت نوع پرداخت",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف   نوع پرداخت",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "PaymentMethod"
+        ],
+        "summary": "ویرایش نوع پرداخت",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات پرداخت",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePaymentMethodDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePaymentMethodDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePaymentMethodDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "PaymentMethod"
+        ],
+        "summary": "حذف پرداخت",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/PaymentMethod": {
+      "get": {
+        "tags": [
+          "PaymentMethod"
+        ],
+        "summary": "دریافت همه پرداخت  ها",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "PaymentMethod"
+        ],
+        "summary": "ایجاد نوع پرداخت  جدید",
+        "requestBody": {
+          "description": "اطلاعات پرداخت",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CretaePaymentMethodDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CretaePaymentMethodDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CretaePaymentMethodDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Request/{id}": {
+      "get": {
+        "tags": [
+          "Request"
+        ],
+        "summary": "دریافت  درخواست",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف   درخواست",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Request"
+        ],
+        "summary": "ویرایش درخواست",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات درخواست",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateRequestTypeDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateRequestTypeDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateRequestTypeDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Request"
+        ],
+        "summary": "حذف درخوات",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Request": {
+      "get": {
+        "tags": [
+          "Request"
+        ],
+        "summary": "دریافت همه درخواست ها",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Request"
+        ],
+        "summary": "ایجاد درخواست  جدید",
+        "requestBody": {
+          "description": "اطلاعات پرداخت",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRequestTypeDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRequestTypeDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRequestTypeDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/User": {
+      "post": {
+        "tags": [
+          "User"
+        ],
+        "summary": "ایجاد  کاربر   جدید",
+        "requestBody": {
+          "description": "اطلاعات  کاربر",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddUserDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddUserDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddUserDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "User"
+        ],
+        "summary": "حذف کاربر",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "description": "ردیف کاربر",
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "User"
+        ],
+        "summary": "دریافت    همه  کاربر  ها",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/User/{id}": {
+      "put": {
+        "tags": [
+          "User"
+        ],
+        "summary": "ویرایش  کاربر",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف کاربر",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "اطلاعات کاربر",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddUserDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddUserDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddUserDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "User"
+        ],
+        "summary": "دریافت یک   کاربر",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ردیف   کاربر",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AddGroupAccessDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "userAccessGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserLinkDto"
+            },
+            "nullable": true
+          },
+          "departmentAccessGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DepartmentLinkDto"
+            },
+            "nullable": true
+          },
+          "requestTypeAccessGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RequestTypeLinkDto"
+            },
+            "nullable": true
+          },
+          "creditPlaceAccessGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CreditPlaceLinkDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AddPaymentDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "price": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "dateTime": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "budgetAssignmentId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "paymentMethodId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "userId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        },
+        "additionalProperties": false
+      },
+      "AddUserDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BudgetActionAssignmentDto": {
+        "type": "object",
+        "properties": {
+          "assignPrice": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "budgetActionId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BudgetAssignmentView": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "budgetRequestId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreateBudgetActionDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "budgetRequestId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "yearMonthAndCost": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/YearMonthAndCostDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreateBudgetAssignmentDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "userId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "budgetRequestId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "budgetActionAssignmentDto": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BudgetActionAssignmentDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreateBudgetRequestDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "departmentId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "creditPlaceId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "requestTypeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "userId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "year": {
+            "type": "string",
+            "nullable": true
+          },
+          "dateTime": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "budgetActions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CreateBudgetActionDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreateCreditPlaceDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreateDepartmentDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreateRequestTypeDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreditPlaceLinkDto": {
+        "type": "object",
+        "properties": {
+          "creditPlaceId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "register": {
+            "type": "boolean"
+          },
+          "look": {
+            "type": "boolean"
+          },
+          "edit": {
+            "type": "boolean"
+          },
+          "delete": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CretaePaymentMethodDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DepartmentLinkDto": {
+        "type": "object",
+        "properties": {
+          "departmentId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "register": {
+            "type": "boolean"
+          },
+          "look": {
+            "type": "boolean"
+          },
+          "edit": {
+            "type": "boolean"
+          },
+          "delete": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RequestTypeLinkDto": {
+        "type": "object",
+        "properties": {
+          "requestTypeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "register": {
+            "type": "boolean"
+          },
+          "look": {
+            "type": "boolean"
+          },
+          "edit": {
+            "type": "boolean"
+          },
+          "delete": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateAccessGroupDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "userAccessGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserLinkDto"
+            },
+            "nullable": true
+          },
+          "departmentAccessGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DepartmentLinkDto"
+            },
+            "nullable": true
+          },
+          "requestTypeAccessGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RequestTypeLinkDto"
+            },
+            "nullable": true
+          },
+          "creditPlaceAccessGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CreditPlaceLinkDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateBudgetRequestDto": {
+        "type": "object",
+        "properties": {
+          "createBudgetRequestDto": {
+            "$ref": "#/components/schemas/CreateBudgetRequestDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateCreditPlaceDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateDepartmentDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdatePaymentMethodDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateRequestTypeDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserLinkDto": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        },
+        "additionalProperties": false
+      },
+      "YearMonthAndCostDto": {
+        "type": "object",
+        "properties": {
+          "yearAndMonth": {
+            "type": "string",
+            "nullable": true
+          },
+          "cost": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

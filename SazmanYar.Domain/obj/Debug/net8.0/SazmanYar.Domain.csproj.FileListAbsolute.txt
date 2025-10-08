@@ -1,0 +1,11 @@
+D:\lib\SazmanYar\SazmanYar.Domain\bin\Debug\net8.0\SazmanYar.Domain.deps.json
+D:\lib\SazmanYar\SazmanYar.Domain\bin\Debug\net8.0\SazmanYar.Domain.dll
+D:\lib\SazmanYar\SazmanYar.Domain\bin\Debug\net8.0\SazmanYar.Domain.pdb
+D:\lib\SazmanYar\SazmanYar.Domain\obj\Debug\net8.0\SazmanYar.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\lib\SazmanYar\SazmanYar.Domain\obj\Debug\net8.0\SazmanYar.Domain.AssemblyInfoInputs.cache
+D:\lib\SazmanYar\SazmanYar.Domain\obj\Debug\net8.0\SazmanYar.Domain.AssemblyInfo.cs
+D:\lib\SazmanYar\SazmanYar.Domain\obj\Debug\net8.0\SazmanYar.Domain.csproj.CoreCompileInputs.cache
+D:\lib\SazmanYar\SazmanYar.Domain\obj\Debug\net8.0\SazmanYar.Domain.dll
+D:\lib\SazmanYar\SazmanYar.Domain\obj\Debug\net8.0\refint\SazmanYar.Domain.dll
+D:\lib\SazmanYar\SazmanYar.Domain\obj\Debug\net8.0\SazmanYar.Domain.pdb
+D:\lib\SazmanYar\SazmanYar.Domain\obj\Debug\net8.0\ref\SazmanYar.Domain.dll
